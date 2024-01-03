@@ -110,7 +110,6 @@ tags
 [._]*.un~
 
 ### VisualStudioCode ###
-.vscode
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -128,11 +127,10 @@ npm-debug.log
 .DS_Store
 node_modules/
 private-key.pem
-.env
 *.pem
-.vscode
 yarn.lock
 
 # aws sam stuff
 .aws-sam
 samconfig.toml
+config.bat

@@ -5,8 +5,8 @@
   "repository": "https://github.com/github/safe-settings.git",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --inspect",
-    "start": "probot run ./index.js",
+    "dev": "node init && nodemon --inspect",
+    "start": "node init && probot run ./index.js",
     "test": "npm-run-all --print-label --parallel lint:* --parallel test:*",
     "lint:es": "eslint .",
     "lint:js": "standard",
@@ -27,7 +27,7 @@
     "eta": "^3.0.3",
     "js-yaml": "^4.1.0",
     "node-cron": "^3.0.2",
-    "probot": "^12.3.1",
+    "probot": "^12.3.3",
     "octokit": "^3.1.2"
   },
   "devDependencies": {
